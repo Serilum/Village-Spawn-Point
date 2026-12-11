@@ -1,9 +1,9 @@
 package com.serilum.villagespawnpoint.util;
 
-import com.natamus.collective.config.DuskConfigModToggles;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.VillageSpawnFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.config.DuskConfigModToggles;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.VillageSpawnFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.villagespawnpoint.data.Constants;
 import com.serilum.villagespawnpoint.data.Variables;
 import net.minecraft.core.BlockPos;
@@ -28,7 +28,7 @@ public class Util {
 	}
 
 	public static boolean shouldSearchForVillage(ServerLevel serverLevel) {
-		if (serverLevel.isDebug() || isBiomeSpawnPointEnabled()) {
+		if (serverLevel.getServer().getWorldData().isDebugWorld() || isBiomeSpawnPointEnabled()) {
 			return false;
 		}
 

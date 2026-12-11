@@ -1,7 +1,7 @@
 package com.serilum.villagespawnpoint;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.villagespawnpoint.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.villagespawnpoint.neoforge.events.NeoForgeVillageSpawnEvent;
 import com.serilum.villagespawnpoint.util.Reference;

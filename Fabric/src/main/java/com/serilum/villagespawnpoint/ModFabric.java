@@ -1,8 +1,8 @@
 package com.serilum.villagespawnpoint;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
 import com.serilum.villagespawnpoint.events.VillageSpawnEvent;
 import com.serilum.villagespawnpoint.util.Reference;
 import net.fabricmc.api.ModInitializer;

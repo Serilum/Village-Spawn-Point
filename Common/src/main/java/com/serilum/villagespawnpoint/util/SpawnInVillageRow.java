@@ -1,7 +1,7 @@
 package com.serilum.villagespawnpoint.util;
 
-import com.natamus.collective.worldcreation.WorldCreationRows;
-import com.natamus.collective.worldcreation.WorldCreationTab;
+import com.serilum.collective.worldcreation.WorldCreationRows;
+import com.serilum.collective.worldcreation.WorldCreationTab;
 import net.minecraft.client.gui.screens.worldselection.WorldCreationUiState;
 import net.minecraft.network.chat.Component;
 

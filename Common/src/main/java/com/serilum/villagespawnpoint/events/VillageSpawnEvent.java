@@ -1,9 +1,9 @@
 package com.serilum.villagespawnpoint.events;
 
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.FeatureFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
-import com.natamus.collective.functions.VillageSpawnFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.FeatureFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.VillageSpawnFunctions;
 import com.serilum.villagespawnpoint.config.ConfigHandler;
 import com.serilum.villagespawnpoint.util.Reference;
 import com.serilum.villagespawnpoint.util.Util;
